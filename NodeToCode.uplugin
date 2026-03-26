@@ -1,0 +1,28 @@
+{
+    "FileVersion":  3,
+    "Version":  3,
+    "VersionName":  "1.2.3",
+    "FriendlyName":  "Node to Code",
+    "Description":  "Translate Unreal Engine Blueprints to code with cloud providers or local Codex handoff workflows.",
+    "Category":  "Code Plugins",
+    "CreatedBy":  "TigarSigar",
+    "CreatedByURL":  "https://github.com/vacek225/ReNodeToCode-UE-5.7",
+    "DocsURL":  "https://github.com/vacek225/ReNodeToCode-UE-5.7",
+    "MarketplaceURL":  "",
+    "SupportURL":  "https://github.com/vacek225/ReNodeToCode-UE-5.7/issues",
+    "CanContainContent":  true,
+    "IsBetaVersion":  false,
+    "IsExperimentalVersion":  false,
+    "Installed":  false,
+    "Modules":  [
+                    {
+                        "Name":  "NodeToCode",
+                        "Type":  "Editor",
+                        "LoadingPhase":  "PostEngineInit",
+                        "PlatformAllowList":  [
+                                                  "Win64",
+                                                  "Mac"
+                                              ]
+                    }
+                ]
+}
